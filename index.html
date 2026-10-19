@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pesquisa de Suporte · Hydra Evolution</title>
-<meta name="description" content="Pesquisa de experiência com o suporte da Mentoria Hydra Evolution. Leva cerca de 10 minutos.">
+<meta name="description" content="Pesquisa sobre o suporte da Mentoria Hydra Evolution. Leva uns 10 minutinhos.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B0A08">
 <meta property="og:title" content="Pesquisa de Suporte · Mentoria Hydra Evolution">
-<meta property="og:description" content="Sócio(a) Hydra, sua experiência vai definir o próximo nível do suporte. Leva cerca de 10 minutos.">
+<meta property="og:description" content="Sócio(a) Hydra, abre o jogo com a gente sobre o suporte. Leva uns 10 minutinhos.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315130F'/%3E%3Cpath d='M20 16v32M44 16v32M20 34c8-6 16 2 24-4' stroke='%23C9A85A' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -412,6 +412,7 @@
   }
   .next-steps li + li { margin-top: 8px; }
   .next-steps strong { color: var(--ink); font-weight: 600; }
+  .done-sign { margin: -8px 0 20px; color: var(--gold-deep); font: 700 15px/1.4 'Montserrat', sans-serif; }
 
   .footnote { max-width: 520px; margin: 20px auto 0; color: var(--muted); font-size: 12.5px; text-align: center; }
 
@@ -440,30 +441,30 @@
 <main class="wrap">
 
   <noscript>
-    <div class="card pad"><p>Para responder a pesquisa, ative o JavaScript do seu navegador.</p></div>
+    <div class="card pad"><p>Pra responder a pesquisa, ativa o JavaScript do seu navegador.</p></div>
   </noscript>
 
   <section class="card pad welcome" id="viewWelcome">
     <p class="eyebrow">Sócio(a) Hydra Evolution</p>
-    <h1>Sua experiência vai definir o próximo nível do suporte.</h1>
-    <p class="lead">Queremos entender, sem filtro, o que já está funcionando, onde você trava e como o suporte pode te levar mais longe. Cada resposta é lida pelo nosso time.</p>
+    <h1>Abre o jogo com a gente sobre o suporte.</h1>
+    <p class="lead">A ideia é simples: entender o que já tá funcionando, onde é que você trava e como é que o suporte pode te levar mais longe. Pode falar sem filtro, a gente lê resposta por resposta. Beleza?</p>
     <ul class="facts">
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <span><strong>Cerca de 10 minutos</strong>, em 6 etapas curtas.</span>
+        <span><strong>Uns 10 minutinhos</strong>, em 6 etapas curtas.</span>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg>
-        <span><strong>Salvamento automático</strong> neste aparelho, se você precisar pausar.</span>
+        <span><strong>Salva sozinho</strong> neste aparelho. Precisou parar? Quando voltar, tá tudo lá.</span>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
-        <span><strong>Uso interno:</strong> suas respostas ficam só com o time da mentoria.</span>
+        <span><strong>Fica entre a gente:</strong> suas respostas vão só pro time da mentoria.</span>
       </li>
     </ul>
     <div class="actions">
       <button type="button" class="btn btn-primary" id="btnStart">
-        <span id="btnStartText">Começar a pesquisa</span>
+        <span id="btnStartText">Bora começar</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </button>
       <button type="button" class="btn-link" id="btnRestart" hidden>Começar do zero</button>
@@ -491,7 +492,7 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </button>
     </div>
-    <p class="nav-note">Suas respostas ficam salvas neste aparelho até o envio.</p>
+    <p class="nav-note">Tá tudo salvo neste aparelho até você enviar.</p>
   </form>
 
   <section class="card pad done" id="viewDone" hidden>
@@ -499,17 +500,18 @@
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
     </div>
     <p class="eyebrow">Respostas recebidas</p>
-    <h1 id="doneTitle" tabindex="-1">Obrigado!</h1>
-    <p class="lead">Sua resposta já está com o nosso time. É com ela que a gente decide o que melhorar primeiro no suporte da mentoria.</p>
+    <h1 id="doneTitle" tabindex="-1">Valeu demais!</h1>
+    <p class="lead">Valeu por abrir o jogo com a gente. Sua resposta já tá com o time, e é com ela que a gente decide o que melhorar primeiro no suporte.</p>
     <ol class="next-steps">
-      <li><strong>Lemos todas as respostas</strong>, uma por uma.</li>
-      <li><strong>Priorizamos</strong> o que mais aparece e o que mais trava a operação.</li>
-      <li><strong>Contamos na comunidade</strong> o que mudou a partir daqui.</li>
+      <li><strong>A gente lê tudo</strong>, resposta por resposta.</li>
+      <li><strong>Prioriza</strong> o que mais aparece e o que mais trava a operação de vocês.</li>
+      <li><strong>Conta na comunidade</strong> o que mudou a partir daqui.</li>
     </ol>
-    <a class="btn btn-primary" id="linkComunidade" href="#">Voltar para a comunidade</a>
+    <p class="done-sign">Tamo junto, bora pra cima! 👊🏽</p>
+    <a class="btn btn-primary" id="linkComunidade" href="#">Voltar pra comunidade</a>
   </section>
 
-  <p class="footnote">Mentoria Hydra Evolution · Pesquisa interna de experiência. Seus dados são usados apenas para melhorar a mentoria e não são compartilhados.</p>
+  <p class="footnote">Mentoria Hydra Evolution · Pesquisa interna. Seus dados servem só pra melhorar a mentoria e não são compartilhados com ninguém.</p>
 </main>
 
 <script>
@@ -546,67 +548,67 @@
   const STEPS = [
     {
       title: 'Sobre você',
-      intro: 'Para a gente entender de onde você está falando.',
+      intro: 'Primeiro, deixa a gente te conhecer um pouquinho.',
       questions: [
-        { id: 'nome', type: 'text', col: 'Nome', required: true, label: 'Seu nome completo', autocomplete: 'name', placeholder: 'Como está no seu cadastro' },
-        { id: 'email', type: 'email', col: 'E-mail', required: true, label: 'E-mail usado na compra da mentoria', help: 'É por ele que encontramos o seu cadastro.', autocomplete: 'email', placeholder: 'voce@email.com' },
-        { id: 'whatsapp', type: 'tel', col: 'WhatsApp', label: 'WhatsApp com DDD', help: 'Só usamos se você autorizar contato no final da pesquisa.', autocomplete: 'tel', placeholder: '(11) 91234-5678' },
-        { id: 'tempo', type: 'single', layout: 'chips', col: 'Tempo na mentoria', required: true, label: 'Há quanto tempo você está na Mentoria Hydra Evolution?',
+        { id: 'nome', type: 'text', col: 'Nome', required: true, label: 'Qual é o seu nome completo?', autocomplete: 'name', placeholder: 'Do jeitinho que tá no seu cadastro' },
+        { id: 'email', type: 'email', col: 'E-mail', required: true, label: 'E-mail que você usou na compra da mentoria', help: 'É por ele que a gente acha o seu cadastro.', autocomplete: 'email', placeholder: 'voce@email.com' },
+        { id: 'whatsapp', type: 'tel', col: 'WhatsApp', label: 'Seu WhatsApp com DDD', help: 'A gente só te chama se você autorizar lá no final.', autocomplete: 'tel', placeholder: '(11) 91234-5678' },
+        { id: 'tempo', type: 'single', layout: 'chips', col: 'Tempo na mentoria', required: true, label: 'Há quanto tempo você tá na Hydra Evolution?',
           options: ['Menos de 1 mês', '1 a 3 meses', '3 a 6 meses', '6 meses a 1 ano', 'Mais de 1 ano'] },
-        { id: 'estrategia', type: 'single', cols: 2, col: 'Estratégia de tráfego', required: true, label: 'Hoje, qual estratégia você usa para vender?',
+        { id: 'estrategia', type: 'single', cols: 2, col: 'Estratégia de tráfego', required: true, label: 'Hoje, como é que você vende?',
           options: [
-            { v: 'Tráfego pago', d: 'Anúncios no Meta Ads' },
+            { v: 'Tráfego pago', d: 'Anúncios no Meta Ads (Facebook e Instagram)' },
             { v: 'Orgânico', d: 'Vídeos e posts no Instagram, TikTok e TikTok Shop' },
             { v: 'Pago e orgânico', d: 'Uso os dois ao mesmo tempo' },
-            { v: 'Ainda não defini', d: 'Estou decidindo por onde começar' },
+            { v: 'Ainda não defini', d: 'Tô decidindo por onde começar' },
           ] },
-        { id: 'fase', type: 'single', cols: 2, col: 'Fase da operação', required: true, label: 'Em que fase da operação você está hoje?',
+        { id: 'fase', type: 'single', cols: 2, col: 'Fase da operação', required: true, label: 'Em que fase da operação você tá hoje?',
           options: [
-            { v: 'Ainda não comecei', d: 'Assistindo às aulas e me organizando' },
+            { v: 'Ainda não comecei', d: 'Tô assistindo às aulas e me organizando' },
             { v: 'Montando a estrutura', d: 'Perfis, contas, BM, pixel, afiliação, página' },
-            { v: 'Divulgando, sem vendas', d: 'Já anuncio ou posto, mas ainda não vendi' },
+            { v: 'Divulgando, sem vendas', d: 'Já anuncio ou posto, mas a venda ainda não veio' },
             { v: 'Primeiras vendas', d: 'Já vendi, mas ainda sem constância' },
-            { v: 'Vendendo com constância', d: 'Tenho vendas toda semana' },
+            { v: 'Vendendo com constância', d: 'Tô vendendo toda semana' },
             { v: 'Escalando', d: 'Mais orçamento, mais vídeos, mais contas e ofertas' },
           ] },
-        { id: 'horas', type: 'single', layout: 'chips', col: 'Horas por semana na operação', required: true, label: 'Quanto tempo por semana você consegue dedicar à operação?',
+        { id: 'horas', type: 'single', layout: 'chips', col: 'Horas por semana na operação', required: true, label: 'Quanto tempo por semana você consegue dedicar pra operação?',
           options: ['Até 3h', '3 a 7h', '7 a 15h', '15 a 30h', 'Mais de 30h'] },
       ],
     },
     {
-      title: 'Aplicação e resultados',
-      intro: 'O que já saiu da aula e virou prática na sua operação.',
+      title: 'Mão na massa',
+      intro: 'O que já saiu da aula e virou prática aí na sua operação.',
       questions: [
         { id: 'aplicou', type: 'multi', cols: 2, col: 'O que já aplicou', required: true, label: 'O que você já conseguiu colocar em prática?',
-          help: 'Marque tudo o que você já aplicou de verdade, nem que tenha sido uma vez.',
+          help: 'Marca tudo o que você já aplicou de fato, nem que tenha sido uma vez só.',
           exclusive: 'Ainda não consegui aplicar nada',
           options: [
             'Estrutura de contingência (BM, perfis, pixel)',
             'Afiliação e escolha de oferta',
             'Espionagem de ofertas e criativos (OffersPro)',
-            'Criativos para anúncios (edição, hook)',
+            'Criativos pra anúncio (edição, gancho)',
             'Subir campanhas no Meta Ads (ABO/CBO)',
-            'Leitura de métricas, corte e otimização',
+            'Ler métricas, cortar e otimizar',
             'Escala de campanhas',
-            'Perfil configurado para o orgânico',
-            'Vídeos para o orgânico (Reels, TikTok)',
+            'Perfil configurado pro orgânico',
+            'Vídeos pro orgânico (Reels, TikTok)',
             'Postagem com constância',
             'TikTok Shop',
-            'IA para vídeos, criativos e copy (ex.: VEO3)',
+            'IA pra vídeos, criativos e copy (ex.: VEO3)',
             'Vendas em dólar (Worldwide)',
             'Ainda não consegui aplicar nada',
           ] },
-        { id: 'aplicou_relato', type: 'textarea', col: 'Relato do que aplicou', label: 'Conte o que você aplicou e qual resultado isso trouxe.',
-          placeholder: 'Ex.: subi minha primeira campanha ABO e fiz 3 vendas, ou postei 30 vídeos no TikTok e fiz a primeira venda pelo orgânico.' },
-        { id: 'retorno', type: 'single', cols: 2, col: 'Retorno financeiro', required: true, label: 'Você já teve retorno financeiro com o que aprendeu na mentoria?',
-          options: ['Ainda não', 'Já fiz as primeiras vendas', 'Já recuperei o que investi na mentoria', 'Tenho lucro todo mês'] },
+        { id: 'aplicou_relato', type: 'textarea', col: 'Relato do que aplicou', label: 'Conta pra gente: o que você aplicou e que resultado isso trouxe?',
+          placeholder: 'Ex.: subi minha primeira campanha e saíram 3 vendas, ou postei 30 vídeos no TikTok e veio a primeira venda pelo orgânico.' },
+        { id: 'retorno', type: 'single', cols: 2, col: 'Retorno financeiro', required: true, label: 'Você já fez grana com o que aprendeu na mentoria?',
+          options: ['Ainda não', 'Já fiz as primeiras vendas', 'Já recuperei o que investi na mentoria', 'Já tô lucrando todo mês'] },
       ],
     },
     {
-      title: 'Dificuldades',
-      intro: 'Sem filtro. É aqui que a gente descobre onde agir primeiro.',
+      title: 'Onde é que trava',
+      intro: 'Aqui é pra abrir a real, sem filtro. Travar faz parte do processo, e é com essas respostas que a gente descobre onde agir primeiro.',
       questions: [
-        { id: 'trava', type: 'single', cols: 2, col: 'Onde mais trava', required: true, label: 'Em qual etapa você mais trava hoje?',
+        { id: 'trava', type: 'single', cols: 2, col: 'Onde mais trava', required: true, label: 'Hoje, onde é que você mais trava?',
           options: [
             'Estrutura técnica (BM, perfis, pixel, bloqueios)',
             'Escolher a oferta certa',
@@ -615,21 +617,21 @@
             'Ler métricas e decidir o que cortar ou escalar',
             'Escalar sem perder o resultado',
             'Crescer o perfil no orgânico',
-            'Transformar visualizações em vendas',
+            'Transformar visualização em venda',
             'Postar com constância',
-            'Tempo e rotina para executar',
-            'Capital para investir',
+            'Tempo e rotina pra executar',
+            'Grana pra investir',
             'Confiança e mentalidade',
             'Outro',
           ] },
-        { id: 'trava_outro', type: 'text', sub: true, col: 'Onde mais trava (outro)', required: true, label: 'Qual?',
+        { id: 'trava_outro', type: 'text', sub: true, col: 'Onde mais trava (outro)', required: true, label: 'Qual? Conta aí.',
           showIf: a => a.trava === 'Outro', note: 'Só aparece se a pessoa escolher "Outro".' },
         { id: 'videos_semana', type: 'single', layout: 'chips', col: 'Vídeos produzidos por semana', required: true,
-          label: 'Quantos vídeos você produz por semana hoje, somando anúncio e orgânico?',
+          label: 'Hoje, quantos vídeos você produz por semana, somando anúncio e orgânico?',
           options: ['Nenhum', '1 a 3', '4 a 7', '8 a 15', 'Mais de 15'] },
         { id: 'videos_trava', type: 'multi', cols: 2, col: 'Dificuldades na criação de vídeos', required: true,
-          label: 'Na criação de vídeos, o que mais pega para você?',
-          help: 'Vale para vídeo de anúncio e de orgânico. Marque tudo o que se aplica.',
+          label: 'Na hora de criar vídeo, o que mais pega pra você?',
+          help: 'Vale pra vídeo de anúncio e de orgânico. Marca tudo o que se aplica.',
           exclusive: 'Não tenho dificuldade com vídeos',
           options: [
             'Ter ideias e escrever o roteiro',
@@ -640,111 +642,111 @@
             'Entender por que um vídeo funcionou ou não',
             'Não tenho dificuldade com vídeos',
           ] },
-        { id: 'dificuldade', type: 'textarea', col: 'Maior dificuldade', required: true, label: 'Descreva a sua maior dificuldade neste momento.',
+        { id: 'dificuldade', type: 'textarea', col: 'Maior dificuldade', required: true, label: 'Qual é a sua maior dificuldade agora? Conta com detalhe.',
           help: 'Quanto mais específico, mais rápido a gente consegue agir.',
           placeholder: 'Ex.: minhas contas caem depois de 2 dias rodando, ou meus vídeos travam em 200 visualizações.' },
-        { id: 'reacao', type: 'single', cols: 2, col: 'Primeira reação ao travar', required: true, label: 'Quando você trava, o que costuma fazer primeiro?',
+        { id: 'reacao', type: 'single', cols: 2, col: 'Primeira reação ao travar', required: true, label: 'Quando você trava, qual é a primeira coisa que você faz?',
           options: [
             'Chamo o suporte no WhatsApp',
             'Pergunto na comunidade (Circle)',
             'Volto nas aulas gravadas',
             'Espero a próxima call ou encontro ao vivo',
             'Pesquiso por fora (YouTube, Google, IA)',
-            'Fico parado(a) até alguém me ajudar',
+            'Fico parado(a) esperando alguém me ajudar',
             'Deixo aquela etapa de lado',
           ] },
         { id: 'ces', type: 'scale', min: 1, max: 7, col: 'Facilidade de conseguir ajuda (1 a 7)', required: true,
-          label: 'No geral, quão fácil é conseguir ajuda quando você precisa?', ends: ['Muito difícil', 'Muito fácil'] },
+          label: 'De 1 a 7: quando você precisa de ajuda, é fácil conseguir?', ends: ['Muito difícil', 'Muito fácil'] },
       ],
     },
     {
-      title: 'Como tem sido o suporte',
-      intro: 'Avalie cada canal pelo que você viveu na prática.',
+      title: 'Como tá o suporte',
+      intro: 'Avalia cada canal pelo que você viveu de fato, não pelo que ouviu falar. Beleza?',
       questions: [
-        { id: 'canais', type: 'channels', required: true, label: 'Como você usa e avalia cada canal?',
+        { id: 'canais', type: 'channels', required: true, label: 'Como é que você usa e avalia cada canal?',
           channels: [
             { id: 'whatsapp', name: 'WhatsApp', desc: 'Grupo e atendimento pelo WhatsApp', icon: 'chat' },
-            { id: 'call', name: 'Call de suporte', desc: 'Encontros ao vivo para tirar dúvidas em grupo', icon: 'video' },
+            { id: 'call', name: 'Call de suporte', desc: 'Encontros ao vivo pra tirar dúvida em grupo', icon: 'video' },
             { id: 'um', name: 'Atendimento 1:1', desc: 'Sessão individual com especialista', icon: 'user' },
-            { id: 'circle', name: 'Circle', desc: 'Comunidade, conteúdos e cronograma de encontros', icon: 'users' },
+            { id: 'circle', name: 'Circle', desc: 'Comunidade, conteúdos e cronograma dos encontros', icon: 'users' },
           ] },
         { id: 'wpp_tempo', type: 'single', layout: 'chips', col: 'WhatsApp · tempo de resposta', required: true,
-          label: 'No WhatsApp, em quanto tempo você costuma ter resposta?',
+          label: 'No WhatsApp, em quanto tempo costuma chegar a resposta?',
           options: ['Em até 1 hora', 'De 1 a 4 horas', 'No mesmo dia', 'No dia seguinte ou mais', 'Às vezes fico sem resposta'],
-          showIf: a => !!a['canais.whatsapp.freq'] && a['canais.whatsapp.freq'] !== NUNCA, note: 'Só aparece para quem usa o WhatsApp.' },
-        { id: 'canal_top', type: 'single', layout: 'chips', col: 'Canal que mais ajuda', required: true, label: 'Qual canal mais te ajuda hoje?',
+          showIf: a => !!a['canais.whatsapp.freq'] && a['canais.whatsapp.freq'] !== NUNCA, note: 'Só aparece pra quem usa o WhatsApp.' },
+        { id: 'canal_top', type: 'single', layout: 'chips', col: 'Canal que mais ajuda', required: true, label: 'Hoje, qual canal mais te ajuda?',
           options: ['WhatsApp', 'Call de suporte', 'Atendimento 1:1', 'Circle', 'Nenhum ainda'] },
-        { id: 'fcr', type: 'single', layout: 'chips', col: 'Resolvido no 1º contato', required: true, label: 'Suas dúvidas costumam ser resolvidas no primeiro contato?',
+        { id: 'fcr', type: 'single', layout: 'chips', col: 'Resolvido no 1º contato', required: true, label: 'Sua dúvida costuma ser resolvida logo no primeiro contato?',
           options: ['Sempre', 'Na maioria das vezes', 'Às vezes', 'Raramente', 'Nunca'] },
         { id: 'concorda', type: 'likert', required: true, colPrefix: 'Concorda (1 a 5): ', label: 'O quanto você concorda com cada frase?',
           help: '1 = discordo totalmente · 5 = concordo totalmente',
           statements: [
-            { id: 'onboarding', col: 'Soube por onde começar', text: 'Quando entrei, soube exatamente por onde começar.' },
-            { id: 'clareza', col: 'Sabe onde pedir ajuda', text: 'Sei onde pedir ajuda para cada tipo de dúvida.' },
-            { id: 'qualidade', col: 'Respostas claras e aplicáveis', text: 'As respostas que recebo são claras e dá para aplicar.' },
-            { id: 'contexto', col: 'Atendimento entende seu momento', text: 'Quem me atende entende o meu momento na operação.' },
-            { id: 'seguranca', col: 'À vontade para perguntar', text: 'Me sinto à vontade para perguntar, mesmo o que parece básico.' },
+            { id: 'onboarding', col: 'Soube por onde começar', text: 'Quando entrei, eu sabia direitinho por onde começar.' },
+            { id: 'clareza', col: 'Sabe onde pedir ajuda', text: 'Sei onde pedir ajuda pra cada tipo de dúvida.' },
+            { id: 'qualidade', col: 'Respostas claras e aplicáveis', text: 'As respostas que recebo são claras e dá pra aplicar na hora.' },
+            { id: 'contexto', col: 'Atendimento entende seu momento', text: 'Quem me atende entende o momento da minha operação.' },
+            { id: 'seguranca', col: 'À vontade para perguntar', text: 'Fico à vontade pra perguntar, mesmo o que parece básico.' },
             { id: 'acompanhado', col: 'Se sente acompanhado(a)', text: 'Me sinto acompanhado(a), e não sozinho(a) na operação.' },
           ] },
-        { id: 'momento', type: 'textarea', col: 'Momento marcante com o suporte', label: 'Conte uma situação em que o suporte fez diferença, ou em que deixou a desejar.' },
+        { id: 'momento', type: 'textarea', col: 'Momento marcante com o suporte', label: 'Conta uma situação em que o suporte fez diferença pra você, ou em que deixou a desejar.' },
       ],
     },
     {
       title: 'Conteúdos e aulas',
-      intro: 'Ajude a montar os próximos encontros e conteúdos da mentoria.',
+      intro: 'Ajuda a gente a montar os próximos encontros. O que você quer ver por aqui?',
       questions: [
-        { id: 'temas', type: 'topics', label: 'Quais temas você sente falta na mentoria?',
-          help: 'Marque os temas e escolha o formato que mais te ajuda em cada um.',
+        { id: 'temas', type: 'topics', label: 'Que temas você sente falta na mentoria?',
+          help: 'Marca os temas e escolhe o formato que mais te ajuda em cada um.',
           topics: [
             'Estrutura e contingência avançada',
             'Escolha e validação de ofertas',
-            'Criativos para anúncios (roteiro, hook, edição)',
+            'Criativos pra anúncio (roteiro, gancho, edição)',
             'Campanhas na prática (ABO e CBO)',
             'Métricas e otimização',
             'Escala com segurança',
-            'Vídeos para o orgânico (roteiro, hook, edição)',
+            'Vídeos pro orgânico (roteiro, gancho, edição)',
             'Crescimento de perfil e constância de postagem',
             'Vendas pelo orgânico (direct)',
             'TikTok Shop',
-            'IA para vídeos e criativos (ex.: VEO3)',
+            'IA pra vídeos e criativos (ex.: VEO3)',
             'Análise ao vivo de campanhas, perfis e vídeos (hot seat)',
             'Vendas em dólar',
             'Rotina, produtividade e mentalidade',
           ] },
-        { id: 'tema_outro', type: 'text', col: 'Outro tema', label: 'Algum outro tema que não está na lista?', placeholder: 'Escreva o tema' },
+        { id: 'tema_outro', type: 'text', col: 'Outro tema', label: 'Tem algum outro tema que não tá na lista?', placeholder: 'Escreve o tema aqui' },
         { id: 'ao_vivo', type: 'single', layout: 'chips', col: 'Acompanha os encontros ao vivo', required: true, label: 'Você consegue acompanhar os encontros ao vivo?',
           options: ['Sempre ao vivo', 'Na maioria das vezes', 'Só pela gravação', 'Não consigo acompanhar'] },
-        { id: 'horarios', type: 'multi', layout: 'chips', col: 'Melhores horários para ao vivo', label: 'Quais horários funcionam melhor para os encontros ao vivo?',
+        { id: 'horarios', type: 'multi', layout: 'chips', col: 'Melhores horários para ao vivo', label: 'Que horário funciona melhor pra você nos encontros ao vivo?',
           options: ['Manhã', 'Tarde', '19h', '20h', '21h', 'Sábado'] },
       ],
     },
     {
-      title: 'Visão geral',
-      intro: 'Últimas perguntas, e talvez as mais importantes.',
+      title: 'Pra fechar',
+      intro: 'Tá acabando! Só que as últimas são as mais importantes, então capricha aí.',
       questions: [
         { id: 'nps', type: 'scale', min: 0, max: 10, col: 'NPS (0 a 10)', required: true,
-          label: 'De 0 a 10, o quanto você recomendaria a Mentoria Hydra Evolution para um amigo?', ends: ['Nada provável', 'Com certeza'] },
+          label: 'De 0 a 10, o quanto você indicaria a Mentoria Hydra Evolution pra um amigo?', ends: ['Nada provável', 'Com certeza'] },
         { id: 'nps_motivo', type: 'textarea', sub: true, col: 'Motivo da nota', label: 'O que mais pesou na sua nota?',
           showIf: a => a.nps != null, note: 'Aparece depois da nota. O título muda conforme a nota: 0 a 6, 7 a 8 ou 9 a 10.',
-          dynamicLabel: a => a.nps <= 6 ? 'O que faltou para a sua nota ser maior?'
-            : a.nps <= 8 ? 'O que faltou para ser um 10?'
-            : 'O que mais fez você dar essa nota?' },
+          dynamicLabel: a => a.nps <= 6 ? 'O que faltou pra sua nota ser maior? Pode abrir o jogo.'
+            : a.nps <= 8 ? 'O que faltou pra ser um 10?'
+            : 'Boa! O que mais pesou pra essa nota?' },
         { id: 'expectativa', type: 'single', layout: 'chips', col: 'Expectativa x realidade', required: true,
-          label: 'Comparando com o que você esperava quando entrou, a mentoria está…',
+          label: 'Comparando com o que você esperava quando entrou, a mentoria tá…',
           options: ['Muito abaixo', 'Abaixo', 'Dentro do esperado', 'Acima', 'Muito acima'] },
         { id: 'sem_mentoria', type: 'single', col: 'Se a mentoria acabasse amanhã', required: true,
-          label: 'Se a mentoria deixasse de existir amanhã, como você se sentiria?',
+          label: 'Se a mentoria acabasse amanhã, como é que você ia se sentir?',
           options: ['Muito desapontado(a)', 'Um pouco desapontado(a)', 'Não faria diferença'] },
         { id: 'uma_coisa', type: 'textarea', col: 'Mudaria UMA coisa no suporte', required: true,
           label: 'Se você pudesse mudar UMA coisa no suporte a partir de amanhã, o que seria?',
-          help: 'Seja direto(a). É a pergunta que mais orienta as nossas decisões.' },
-        { id: 'sugestoes', type: 'textarea', col: 'Outras sugestões', label: 'Outras sugestões de melhoria' },
+          help: 'Cara, essa aqui é a mais importante. Vai direto ao ponto: é ela que mais guia as decisões da gente.' },
+        { id: 'sugestoes', type: 'textarea', col: 'Outras sugestões', label: 'Tem mais alguma sugestão pra gente melhorar?' },
         { id: 'contato', type: 'single', layout: 'chips', col: 'Pode entrar em contato', required: true,
-          label: 'Podemos te chamar para conversar sobre as suas respostas?',
-          help: 'Às vezes, uma conversa de 10 minutos resolve o que um formulário não resolve.',
+          label: 'A gente pode te chamar pra trocar uma ideia sobre as suas respostas?',
+          help: 'Às vezes um papo de 10 minutinhos resolve o que um formulário não resolve.',
           options: ['Sim, pode me chamar', 'Prefiro não'] },
         { id: 'depoimento', type: 'consent', col: 'Autoriza uso como depoimento',
-          label: 'Autorizo usar o que escrevi aqui como depoimento da mentoria, sem expor meus dados de contato.' },
+          label: 'Autorizo usar o que escrevi aqui como depoimento da mentoria, sem mostrar meus dados de contato.' },
       ],
     },
   ];
@@ -843,7 +845,7 @@
           return `<div class="channel">
             <div class="channel-head"><span class="channel-icon" aria-hidden="true">${ICONS[c.icon]}</span>
               <div><h3 class="channel-name">${esc(c.name)}</h3><p class="channel-desc">${esc(c.desc)}</p></div></div>
-            <div class="sub" data-req="${base}.freq">${group(`${lid}-freq`, 'Com que frequência você usa?', chips(`${base}.freq`, FREQ, true))}</div>
+            <div class="sub" data-req="${base}.freq">${group(`${lid}-freq`, 'Quanto você usa?', chips(`${base}.freq`, FREQ, true))}</div>
             <div class="sub" data-req="${base}.nota" data-cond="${base}:usa">${group(`${lid}-nota`, `Que nota você dá? <span class="sub-value" data-value-for="${base}.nota"></span>`, scale(`${base}.nota`, 1, 5, [NOTAS[0], NOTAS[4]]))}</div>
             <div class="sub" data-req="${base}.motivo" data-cond="${base}:nunca">${group(`${lid}-motivo`, 'O que te impede de usar?', chips(`${base}.motivo`, MOTIVOS, true))}</div>
           </div>`;
@@ -856,7 +858,7 @@
           return `<div class="topic">
             <label class="opt is-check"><input type="checkbox" data-path="${path}" data-bool="1">${optBox(t)}</label>
             <div class="topic-fmt" data-req="${path}.fmt" data-cond="${path}:on">
-              <span class="topic-fmt-label" id="${lid}">Prefere em qual formato?</span>
+              <span class="topic-fmt-label" id="${lid}">Qual formato te ajuda mais?</span>
               <div role="radiogroup" aria-labelledby="${lid}">${chips(`${path}.fmt`, FORMATOS, true)}</div>
             </div>
           </div>`;
@@ -967,29 +969,29 @@
     switch (q.type) {
       case 'text':
       case 'textarea':
-        return q.required && !text ? 'Essa resposta é obrigatória.' : '';
+        return q.required && !text ? 'Opa, faltou responder essa aqui.' : '';
       case 'email':
-        if (!text) return q.required ? 'Informe o seu e-mail.' : '';
-        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(text) ? '' : 'Confira o e-mail, parece que falta alguma coisa.';
+        if (!text) return q.required ? 'Opa, faltou o seu e-mail.' : '';
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(text) ? '' : 'Dá uma conferida no e-mail, parece que faltou alguma coisinha.';
       case 'tel':
-        if (!text) return q.required ? 'Informe o seu WhatsApp.' : '';
-        return text.replace(/\D/g, '').length >= 10 ? '' : 'Confira o número, com DDD.';
+        if (!text) return q.required ? 'Opa, faltou o seu WhatsApp.' : '';
+        return text.replace(/\D/g, '').length >= 10 ? '' : 'Dá uma conferida no número, com DDD.';
       case 'single':
       case 'scale':
-        return q.required && isEmpty(v) ? 'Escolha uma opção.' : '';
+        return q.required && isEmpty(v) ? 'Escolhe uma opção aqui.' : '';
       case 'multi':
-        return q.required && isEmpty(v) ? 'Marque pelo menos uma opção.' : '';
+        return q.required && isEmpty(v) ? 'Marca pelo menos uma opção.' : '';
       case 'likert': {
         const n = countMissing(qEls[q.id]);
-        return n ? `Falta responder ${n === 1 ? '1 frase' : `${n} frases`}.` : '';
+        return n ? `Faltou responder ${n === 1 ? '1 frase' : `${n} frases`}.` : '';
       }
       case 'channels': {
         const n = countMissing(qEls[q.id]);
-        return n ? `Falta completar ${n === 1 ? '1 item' : `${n} itens`} nos canais (destacados em vermelho).` : '';
+        return n ? `Faltou completar ${n === 1 ? '1 item' : `${n} itens`} nos canais. Tá marcado em vermelho.` : '';
       }
       case 'topics': {
         const n = countMissing(qEls[q.id]);
-        return n ? 'Escolha o formato dos temas que você marcou.' : '';
+        return n ? 'Escolhe o formato dos temas que você marcou.' : '';
       }
       default:
         return '';
@@ -1181,14 +1183,14 @@
       }
       clearSaved();
       const first = String(answers.nome || '').trim().split(/\s+/)[0];
-      $('#doneTitle').textContent = first ? `Obrigado, ${first}!` : 'Obrigado!';
+      $('#doneTitle').textContent = first ? `Valeu demais, ${first}!` : 'Valeu demais!';
       viewForm.hidden = true;
       viewDone.hidden = false;
       scrollToCard(viewDone);
       $('#doneTitle').focus({ preventScroll: true });
     } catch (err) {
       console.error(err);
-      formAlert.textContent = 'Não conseguimos enviar agora. Confira a sua internet e toque em "Enviar respostas" de novo. Nada do que você escreveu foi perdido.';
+      formAlert.textContent = 'Opa, não deu pra enviar agora. Dá uma olhada na sua internet e toca em "Enviar respostas" de novo. Fica tranquilo(a): nada do que você escreveu se perdeu.';
       formAlert.hidden = false;
       btnNextText.textContent = 'Enviar respostas';
     } finally {
