@@ -94,6 +94,8 @@ function enviarAlerta_(d) {
     'Pode entrar em contato: ' + campo('Pode entrar em contato'),
     '',
     'Tempo na mentoria: ' + campo('Tempo na mentoria'),
+    'Experiência antes: ' + campo('Experiência antes da mentoria'),
+    'Objetivo em 3 meses: ' + campo('Objetivo nos próximos 3 meses'),
     'Estratégia: ' + campo('Estratégia de tráfego'),
     'Fase da operação: ' + campo('Fase da operação'),
     'Onde mais trava: ' + campo('Onde mais trava'),

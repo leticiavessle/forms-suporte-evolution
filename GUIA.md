@@ -67,8 +67,11 @@ Acrescente `?origem=` ao link para saber de onde veio cada resposta (coluna **Or
 
 ## Lendo os resultados
 
-**Dificuldade individual de cada Sócio.** Cada linha é uma pessoa, com nome, e-mail e WhatsApp. Para ver alguém específico, use **Dados > Criar um filtro** e filtre pelo e-mail. As colunas que mostram a trava da pessoa, lado a lado:
+**Dificuldade individual de cada Sócio.** Cada linha é uma pessoa, com nome e e-mail. O WhatsApp só vem preenchido para quem marcou "Sim, pode me chamar", porque a pesquisa só pede o número a essas pessoas. Para ver alguém específico, use **Dados > Criar um filtro** e filtre pelo e-mail. As colunas que mostram de onde a pessoa partiu, aonde quer chegar e onde trava, lado a lado:
 
+- **Experiência antes da mentoria**: do zero, já tinha tentado, já vendia um pouco ou já vivia disso.
+- **Objetivo nos próximos 3 meses** comparado com **Retorno financeiro**: mostra quem está mais longe do que quer.
+- **Orçamento mensal para anúncios**: explica boa parte de quem marca "Grana pra investir" ou escolhe o orgânico.
 - **Estratégia de tráfego**: pago, orgânico, os dois ou ainda não definiu.
 - **Fase da operação**.
 - **Onde mais trava**.
@@ -79,13 +82,15 @@ Para comparar orgânico com pago, filtre a coluna **Estratégia de tráfego** e 
 
 **Indicadores gerais:**
 
-- **NPS** = % de promotores (9 e 10) menos % de detratores (0 a 6). A coluna **Categoria NPS** já vem preenchida (coluna `BG` da planilha). Fórmula pronta:
-  `=(CONT.SE(Respostas!BG:BG;"Promotor")-CONT.SE(Respostas!BG:BG;"Detrator"))/(CONT.VALORES(Respostas!BG:BG)-1)*100`
+- **NPS** = % de promotores (9 e 10) menos % de detratores (0 a 6). A coluna **Categoria NPS** já vem preenchida (coluna `BJ` da planilha). Fórmula pronta:
+  `=(CONT.SE(Respostas!BJ:BJ;"Promotor")-CONT.SE(Respostas!BJ:BJ;"Detrator"))/(CONT.VALORES(Respostas!BJ:BJ)-1)*100`
+  Se a coluna mudar de letra, confira o cabeçalho **Categoria NPS** na linha 1 e troque `BJ` pela letra certa.
 - **Esforço para conseguir ajuda (CES, 1 a 7)**: média abaixo de 5 indica que pedir ajuda está custando caro para o Sócio.
 - **"Se a mentoria acabasse amanhã"**: 40% ou mais de "Muito desapontado(a)" é sinal forte de valor percebido.
 - **Canais**: cruze *uso* com *por que não usa*. Muito "Não sabia que existia" ou "Não sei como acessar" é problema de onboarding e comunicação, não de atendimento.
 - **Resolvido no 1º contato** baixo + **WhatsApp · tempo de resposta** alto: o gargalo é de capacidade ou de base de respostas prontas.
-- Cruze **Fase da operação**, **Onde mais trava** e **Temas** para montar o cronograma de aulas.
+- Cruze **Fase da operação**, **Onde mais trava** e **Temas** para montar o cronograma de aulas. Cada pessoa escolhe até 3 temas, então os mais marcados são prioridade de verdade.
+- **Formato preferido (sem pensar no preço)**: muito "Acompanhamento individual", "Mentoria em grupo pequeno" ou "Imersão presencial" indica demanda para uma oferta acima da mentoria. Cruze com **Orçamento mensal para anúncios** para ver quem tem perfil para ela.
 - **Feche o ciclo**: detratores que marcaram "Sim, pode me chamar" devem receber contato em até 48h.
 
 ## Mudanças futuras

@@ -552,9 +552,15 @@
       questions: [
         { id: 'nome', type: 'text', col: 'Nome', required: true, label: 'Qual é o seu nome completo?', autocomplete: 'name', placeholder: 'Do jeitinho que tá no seu cadastro' },
         { id: 'email', type: 'email', col: 'E-mail', required: true, label: 'E-mail que você usou na compra da mentoria', help: 'É por ele que a gente acha o seu cadastro.', autocomplete: 'email', placeholder: 'voce@email.com' },
-        { id: 'whatsapp', type: 'tel', col: 'WhatsApp', label: 'Seu WhatsApp com DDD', help: 'A gente só te chama se você autorizar lá no final.', autocomplete: 'tel', placeholder: '(11) 91234-5678' },
         { id: 'tempo', type: 'single', layout: 'chips', col: 'Tempo na mentoria', required: true, label: 'Há quanto tempo você tá na Hydra Evolution?',
           options: ['Menos de 1 mês', '1 a 3 meses', '3 a 6 meses', '6 meses a 1 ano', 'Mais de 1 ano'] },
+        { id: 'experiencia', type: 'single', cols: 2, col: 'Experiência antes da mentoria', required: true, label: 'Antes de entrar na mentoria, como era a sua experiência com venda online?',
+          options: [
+            { v: 'Nunca tinha vendido nada', d: 'Comecei do zero aqui na mentoria' },
+            { v: 'Já tinha tentado, sem resultado', d: 'Tentei sozinho(a) ou com outro curso' },
+            { v: 'Já vendia um pouco', d: 'Fazia umas vendas, mas sem constância' },
+            { v: 'Já vivia disso', d: 'Venda online já era minha renda principal' },
+          ] },
         { id: 'estrategia', type: 'single', cols: 2, col: 'Estratégia de tráfego', required: true, label: 'Hoje, como é que você vende?',
           options: [
             { v: 'Tráfego pago', d: 'Anúncios no Meta Ads (Facebook e Instagram)' },
@@ -573,11 +579,14 @@
           ] },
         { id: 'horas', type: 'single', layout: 'chips', col: 'Horas por semana na operação', required: true, label: 'Quanto tempo por semana você consegue dedicar pra operação?',
           options: ['Até 3h', '3 a 7h', '7 a 15h', '15 a 30h', 'Mais de 30h'] },
+        { id: 'orcamento', type: 'single', layout: 'chips', col: 'Orçamento mensal para anúncios', required: true, label: 'Hoje, quanto você consegue investir por mês em anúncio?',
+          help: 'Só o que vai pro anúncio, sem contar ferramentas.',
+          options: ['Nada por enquanto', 'Até R$ 300', 'R$ 300 a R$ 1 mil', 'R$ 1 mil a R$ 3 mil', 'Mais de R$ 3 mil'] },
       ],
     },
     {
       title: 'Mão na massa',
-      intro: 'O que já saiu da aula e virou prática aí na sua operação.',
+      intro: 'O que já virou prática aí na sua operação, e aonde você quer chegar.',
       questions: [
         { id: 'aplicou', type: 'multi', cols: 2, col: 'O que já aplicou', required: true, label: 'O que você já conseguiu colocar em prática?',
           help: 'Marca tudo o que você já aplicou de fato, nem que tenha sido uma vez só.',
@@ -602,6 +611,9 @@
           placeholder: 'Ex.: subi minha primeira campanha e saíram 3 vendas, ou postei 30 vídeos no TikTok e veio a primeira venda pelo orgânico.' },
         { id: 'retorno', type: 'single', cols: 2, col: 'Retorno financeiro', required: true, label: 'Você já fez grana com o que aprendeu na mentoria?',
           options: ['Ainda não', 'Já fiz as primeiras vendas', 'Já recuperei o que investi na mentoria', 'Já tô lucrando todo mês'] },
+        { id: 'objetivo', type: 'single', cols: 2, col: 'Objetivo nos próximos 3 meses', required: true, label: 'Qual é o principal resultado que você quer com a mentoria nos próximos 3 meses?',
+          help: 'Pensa em lucro: o que sobra depois de pagar os anúncios.',
+          options: ['Fazer a primeira venda', 'Chegar a R$ 1 mil por mês', 'Chegar a R$ 5 mil por mês', 'Chegar a R$ 10 mil por mês', 'Mais de R$ 10 mil por mês'] },
       ],
     },
     {
@@ -695,8 +707,8 @@
       title: 'Conteúdos e aulas',
       intro: 'Ajuda a gente a montar os próximos encontros. O que você quer ver por aqui?',
       questions: [
-        { id: 'temas', type: 'topics', label: 'Que temas você sente falta na mentoria?',
-          help: 'Marca os temas e escolhe o formato que mais te ajuda em cada um.',
+        { id: 'temas', type: 'topics', max: 3, label: 'Que temas você mais sente falta na mentoria?',
+          help: 'Escolhe até 3, os que mais iam te ajudar agora, e o formato que te ajuda em cada um.',
           topics: [
             'Estrutura e contingência avançada',
             'Escolha e validação de ofertas',
@@ -714,10 +726,20 @@
             'Rotina, produtividade e mentalidade',
           ] },
         { id: 'tema_outro', type: 'text', col: 'Outro tema', label: 'Tem algum outro tema que não tá na lista?', placeholder: 'Escreve o tema aqui' },
+        { id: 'formato_ideal', type: 'single', cols: 2, col: 'Formato preferido (sem pensar no preço)', required: true,
+          label: 'Sem pensar no preço: qual formato te faz aprender melhor?',
+          options: [
+            { v: 'Aulas gravadas', d: 'Assisto no meu tempo' },
+            { v: 'Encontros ao vivo em grupo', d: 'Calls com a turma toda' },
+            { v: 'Mentoria em grupo pequeno', d: 'Poucas pessoas, mais atenção pra cada uma' },
+            { v: 'Acompanhamento individual', d: 'Alguém olhando só a minha operação' },
+            { v: 'Imersão presencial', d: 'Uns dias juntos, mão na massa' },
+            { v: 'Comunidade', d: 'Trocando ideia com outros Sócios' },
+          ] },
         { id: 'ao_vivo', type: 'single', layout: 'chips', col: 'Acompanha os encontros ao vivo', required: true, label: 'Você consegue acompanhar os encontros ao vivo?',
           options: ['Sempre ao vivo', 'Na maioria das vezes', 'Só pela gravação', 'Não consigo acompanhar'] },
         { id: 'horarios', type: 'multi', layout: 'chips', col: 'Melhores horários para ao vivo', label: 'Que horário funciona melhor pra você nos encontros ao vivo?',
-          options: ['Manhã', 'Tarde', '19h', '20h', '21h', 'Sábado'] },
+          options: ['Seg a sex · manhã', 'Seg a sex · tarde', 'Seg a sex · 19h', 'Seg a sex · 20h', 'Seg a sex · 21h', 'Sábado'] },
       ],
     },
     {
@@ -745,8 +767,11 @@
           label: 'A gente pode te chamar pra trocar uma ideia sobre as suas respostas?',
           help: 'Às vezes um papo de 10 minutinhos resolve o que um formulário não resolve.',
           options: ['Sim, pode me chamar', 'Prefiro não'] },
+        { id: 'whatsapp', type: 'tel', sub: true, col: 'WhatsApp', required: true, label: 'Qual é o seu WhatsApp com DDD?',
+          help: 'É por ele que a gente vai te chamar.', autocomplete: 'tel', placeholder: '(11) 91234-5678',
+          showIf: a => a.contato === 'Sim, pode me chamar', note: 'Só aparece pra quem aceitar o contato.' },
         { id: 'depoimento', type: 'consent', col: 'Autoriza uso como depoimento',
-          label: 'Autorizo usar o que escrevi aqui como depoimento da mentoria, sem mostrar meus dados de contato.' },
+          label: 'Autorizo usar o que escrevi aqui como depoimento da mentoria, só com o meu primeiro nome e sem dados de contato.' },
       ],
     },
   ];
@@ -990,6 +1015,7 @@
         return n ? `Faltou completar ${n === 1 ? '1 item' : `${n} itens`} nos canais. Tá marcado em vermelho.` : '';
       }
       case 'topics': {
+        if (q.max && topicsPicked(q) > q.max) return topicsLimitMsg(q);
         const n = countMissing(qEls[q.id]);
         return n ? 'Escolhe o formato dos temas que você marcou.' : '';
       }
@@ -997,6 +1023,10 @@
         return '';
     }
   }
+
+  // Temas com limite (max): quantos estão marcados e o aviso de quando passa do limite.
+  const topicsPicked = q => q.topics.filter((t, i) => answers[`${q.id}.${i}`] === true).length;
+  const topicsLimitMsg = q => `Dá pra escolher até ${q.max} temas. Desmarca um pra trocar.`;
 
   function setError(q, msg) {
     const wrap = qEls[q.id];
@@ -1041,6 +1071,15 @@
       answers[path] = q.options.filter(o => picked.includes(o));
       $$(`input[data-path="${path}"]`, stepsEl).forEach(syncInput);
     } else if (el.type === 'checkbox') {
+      // O mesmo clique dispara "input" e "change": o segundo não muda nada.
+      if (el.checked === (answers[path] === true)) return;
+      const tq = QUESTIONS[path.split('.')[0]];
+      if (el.checked && tq && tq.type === 'topics' && tq.max && topicsPicked(tq) >= tq.max) {
+        el.checked = false;
+        setError(tq, topicsLimitMsg(tq));
+        qEls[tq.id].dataset.limit = '1';
+        return;
+      }
       answers[path] = el.checked;
     } else if (el.type === 'radio') {
       if (!el.checked) return;
@@ -1054,7 +1093,11 @@
     refresh();
 
     const wrap = el.closest('[data-q]');
-    if (wrap && wrap.classList.contains('has-error')) {
+    if (wrap && wrap.dataset.limit) {
+      // Some o aviso de limite sem já cobrar o formato dos temas ainda abertos.
+      delete wrap.dataset.limit;
+      setError(QUESTIONS[wrap.dataset.q], '');
+    } else if (wrap && wrap.classList.contains('has-error')) {
       setError(QUESTIONS[wrap.dataset.q], check(QUESTIONS[wrap.dataset.q]));
     }
     save();
