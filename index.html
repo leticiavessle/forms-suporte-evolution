@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0B0A08">
 <meta property="og:title" content="Pesquisa de Suporte · Mentoria Hydra Evolution">
-<meta property="og:description" content="Sócio(a) Hydra, abre o jogo com a gente sobre o suporte. Leva uns 10 minutinhos.">
+<meta property="og:description" content="Sócio(a) Hydra Evolution, abre o jogo com a gente sobre o suporte. Leva uns 10 minutinhos.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315130F'/%3E%3Cpath d='M20 16v32M44 16v32M20 34c8-6 16 2 24-4' stroke='%23C9A85A' stroke-width='7' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -447,7 +447,7 @@
   <section class="card pad welcome" id="viewWelcome">
     <p class="eyebrow">Sócio(a) Hydra Evolution</p>
     <h1>Abre o jogo com a gente sobre o suporte.</h1>
-    <p class="lead">A ideia é simples: entender o que já tá funcionando, onde é que você trava e como é que o suporte pode te levar mais longe. Pode falar sem filtro, a gente lê resposta por resposta. Beleza?</p>
+    <p class="lead">Isso aqui não é pesquisa pra cumprir tabela, é o que vai decidir o que muda no suporte. A gente quer entender o que já tá funcionando, onde é que você trava e como o suporte pode te levar mais longe. Pode falar sem filtro, a gente lê resposta por resposta. Beleza?</p>
     <ul class="facts">
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -464,7 +464,7 @@
     </ul>
     <div class="actions">
       <button type="button" class="btn btn-primary" id="btnStart">
-        <span id="btnStartText">Bora começar</span>
+        <span id="btnStartText">Bora lá</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </button>
       <button type="button" class="btn-link" id="btnRestart" hidden>Começar do zero</button>
@@ -501,13 +501,13 @@
     </div>
     <p class="eyebrow">Respostas recebidas</p>
     <h1 id="doneTitle" tabindex="-1">Valeu demais!</h1>
-    <p class="lead">Valeu por abrir o jogo com a gente. Sua resposta já tá com o time, e é com ela que a gente decide o que melhorar primeiro no suporte.</p>
+    <p class="lead">Sua resposta já tá com o time, e é com ela que a gente decide o que melhorar primeiro no suporte.</p>
     <ol class="next-steps">
       <li><strong>A gente lê tudo</strong>, resposta por resposta.</li>
-      <li><strong>Prioriza</strong> o que mais aparece e o que mais trava a operação de vocês.</li>
+      <li><strong>Prioriza</strong> o que mais aparece e o que mais trava a operação dos Sócios.</li>
       <li><strong>Conta na comunidade</strong> o que mudou a partir daqui.</li>
     </ol>
-    <p class="done-sign">Tamo junto, bora pra cima! 👊🏽</p>
+    <p class="done-sign">Tamo junto. Bora pra cima, Sócio Hydra! 👊🐉</p>
     <a class="btn btn-primary" id="linkComunidade" href="#">Voltar pra comunidade</a>
   </section>
 
@@ -550,8 +550,8 @@
       title: 'Sobre você',
       intro: 'Primeiro, deixa a gente te conhecer um pouquinho.',
       questions: [
-        { id: 'nome', type: 'text', col: 'Nome', required: true, label: 'Qual é o seu nome completo?', autocomplete: 'name', placeholder: 'Do jeitinho que tá no seu cadastro' },
-        { id: 'email', type: 'email', col: 'E-mail', required: true, label: 'E-mail que você usou na compra da mentoria', help: 'É por ele que a gente acha o seu cadastro.', autocomplete: 'email', placeholder: 'voce@email.com' },
+        { id: 'nome', type: 'text', col: 'Nome', required: true, label: 'Qual é o seu nome completo?', autocomplete: 'name', placeholder: 'Igual tá no seu cadastro' },
+        { id: 'email', type: 'email', col: 'E-mail', required: true, label: 'Qual foi o e-mail que você usou na compra da mentoria?', help: 'É por ele que a gente acha o seu cadastro.', autocomplete: 'email', placeholder: 'voce@email.com' },
         { id: 'tempo', type: 'single', layout: 'chips', col: 'Tempo na mentoria', required: true, label: 'Há quanto tempo você tá na Hydra Evolution?',
           options: ['Menos de 1 mês', '1 a 3 meses', '3 a 6 meses', '6 meses a 1 ano', 'Mais de 1 ano'] },
         { id: 'experiencia', type: 'single', cols: 2, col: 'Experiência antes da mentoria', required: true, label: 'Antes de entrar na mentoria, como era a sua experiência com venda online?',
@@ -586,7 +586,7 @@
     },
     {
       title: 'Mão na massa',
-      intro: 'O que já virou prática aí na sua operação, e aonde você quer chegar.',
+      intro: 'O Jeo sempre fala: olha o conteúdo e aplica. Então aqui a gente quer saber o que já virou prática na sua operação, e aonde você quer chegar.',
       questions: [
         { id: 'aplicou', type: 'multi', cols: 2, col: 'O que já aplicou', required: true, label: 'O que você já conseguiu colocar em prática?',
           help: 'Marca tudo o que você já aplicou de fato, nem que tenha sido uma vez só.',
@@ -611,14 +611,14 @@
           placeholder: 'Ex.: subi minha primeira campanha e saíram 3 vendas, ou postei 30 vídeos no TikTok e veio a primeira venda pelo orgânico.' },
         { id: 'retorno', type: 'single', cols: 2, col: 'Retorno financeiro', required: true, label: 'Você já fez grana com o que aprendeu na mentoria?',
           options: ['Ainda não', 'Já fiz as primeiras vendas', 'Já recuperei o que investi na mentoria', 'Já tô lucrando todo mês'] },
-        { id: 'objetivo', type: 'single', cols: 2, col: 'Objetivo nos próximos 3 meses', required: true, label: 'Qual é o principal resultado que você quer com a mentoria nos próximos 3 meses?',
+        { id: 'objetivo', type: 'single', cols: 2, col: 'Objetivo nos próximos 3 meses', required: true, label: 'Pensando nos próximos 3 meses, qual é a sua meta principal com a mentoria?',
           help: 'Pensa em lucro: o que sobra depois de pagar os anúncios.',
           options: ['Fazer a primeira venda', 'Chegar a R$ 1 mil por mês', 'Chegar a R$ 5 mil por mês', 'Chegar a R$ 10 mil por mês', 'Mais de R$ 10 mil por mês'] },
       ],
     },
     {
       title: 'Onde é que trava',
-      intro: 'Aqui é pra abrir a real, sem filtro. Travar faz parte do processo, e é com essas respostas que a gente descobre onde agir primeiro.',
+      intro: 'Aqui é pra abrir a real. Travar é normal e, como o Jeo sempre fala, pra tudo tem jeito. É com essas respostas que a gente descobre onde agir primeiro.',
       questions: [
         { id: 'trava', type: 'single', cols: 2, col: 'Onde mais trava', required: true, label: 'Hoje, onde é que você mais trava?',
           options: [
@@ -673,7 +673,7 @@
     },
     {
       title: 'Como tá o suporte',
-      intro: 'Avalia cada canal pelo que você viveu de fato, não pelo que ouviu falar. Beleza?',
+      intro: 'Avalia cada canal pelo que você viveu de fato, não pelo que ouviu falar. Fechou?',
       questions: [
         { id: 'canais', type: 'channels', required: true, label: 'Como é que você usa e avalia cada canal?',
           channels: [
@@ -718,7 +718,7 @@
             'Escala com segurança',
             'Vídeos pro orgânico (roteiro, gancho, edição)',
             'Crescimento de perfil e constância de postagem',
-            'Vendas pelo orgânico (direct)',
+            'Vendas pelo orgânico (conversa no direct)',
             'TikTok Shop',
             'IA pra vídeos e criativos (ex.: VEO3)',
             'Análise ao vivo de campanhas, perfis e vídeos (hot seat)',
@@ -752,7 +752,7 @@
           showIf: a => a.nps != null, note: 'Aparece depois da nota. O título muda conforme a nota: 0 a 6, 7 a 8 ou 9 a 10.',
           dynamicLabel: a => a.nps <= 6 ? 'O que faltou pra sua nota ser maior? Pode abrir o jogo.'
             : a.nps <= 8 ? 'O que faltou pra ser um 10?'
-            : 'Boa! O que mais pesou pra essa nota?' },
+            : 'Show de bola! O que mais pesou pra essa nota?' },
         { id: 'expectativa', type: 'single', layout: 'chips', col: 'Expectativa x realidade', required: true,
           label: 'Comparando com o que você esperava quando entrou, a mentoria tá…',
           options: ['Muito abaixo', 'Abaixo', 'Dentro do esperado', 'Acima', 'Muito acima'] },
@@ -761,7 +761,7 @@
           options: ['Muito desapontado(a)', 'Um pouco desapontado(a)', 'Não faria diferença'] },
         { id: 'uma_coisa', type: 'textarea', col: 'Mudaria UMA coisa no suporte', required: true,
           label: 'Se você pudesse mudar UMA coisa no suporte a partir de amanhã, o que seria?',
-          help: 'Cara, essa aqui é a mais importante. Vai direto ao ponto: é ela que mais guia as decisões da gente.' },
+          help: 'Essa aqui é muito, muito importante: é ela que mais guia as decisões da gente. Vai direto ao ponto.' },
         { id: 'sugestoes', type: 'textarea', col: 'Outras sugestões', label: 'Tem mais alguma sugestão pra gente melhorar?' },
         { id: 'contato', type: 'single', layout: 'chips', col: 'Pode entrar em contato', required: true,
           label: 'A gente pode te chamar pra trocar uma ideia sobre as suas respostas?',
